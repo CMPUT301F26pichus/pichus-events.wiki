@@ -62,14 +62,22 @@
 | Information to user                                   | App            |
 | Able to be booked by lottery-winning users            | Lottery        |
 | Have waiting lists that can be joined/left by users and adjusted by campsite owners | Reservation   |                      
-|                                                       | WaitingList      |
-|                                                       | Lottery |
+|                                                       | WaitingList    |
+|                                                       | Lottery        |
 |                                                       | User           |
-|                                                       | Campsite Owner       |
+|                                                       | Campsite Owner |
 | | Bookings|
 | | Photo|
 
 
+**Photo**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Promote campsites                                     | App            |
+| Part of a user/campsite owner's profile               | Campsite       |
+|                                                       | Campsite Owner |
+|                                                       | User           |
 
 
 
