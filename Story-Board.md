@@ -12,3 +12,17 @@
 
 ## Story Board Use Case Flows
 Flows ordered from top to bottom: New user → Entrant → Admin → Owner.
+
+![image](https://github.com/user-attachments/assets/cb20f8d5-544b-4dfc-93ac-2536c858d65f)
+
+![image](https://github.com/user-attachments/assets/c3faaa88-5990-4c90-b3a7-9e222ba649eb)
+
+![image](https://github.com/user-attachments/assets/9508f299-7c3e-4ae3-99ff-608529084620)
+
+![image](https://github.com/user-attachments/assets/3e0f2a99-eddf-4177-8d91-a0a06c8b9381)
+
+
+
+
+
+
