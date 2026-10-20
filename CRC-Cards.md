@@ -80,18 +80,17 @@
 |                                                       | User           |
 |                                                       | Admin          |
 
-
-
 ### **Lottery**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Know its campsite or campsites                        | WaitingList    |
+| Know its applicable campsite or campsites             | WaitingList    |
 | Know the registration and booking periods             | Campsite       |
 | Know how many winners to pick                         | Campsite Owner |
 | Draw winners when registration closes                 | User           |
-| Tell winners and losers                               | Reservation    |
-| Create a reservation for each winner who accepts      | Notification   |
+| Notify winners and losers                             | Reservation    |
+| Allow winners to make a reservation                   | Notification   |
+|                                                       | App            |
 
 
 ### **WaitingList**
@@ -99,19 +98,23 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Know which users joined for a campsite                | User           |
-| Add and remove users                                  | Campsite       |
-| Enforce an optional capacity limit                    | Campsite Owner |
-| Hand its users to the lottery for the draw            | Lottery        |
+| Allow campsite owners to notify users enrolled in a waiting list | Campsite |
+| Add and remove users                                  | Campsite Owner |
+| Enforce an optional capacity limit                    | Lottery        |
+| Hand its users to the lottery for the draw            | App            |
+|                                                       | Notification   |
+|                                                       | Message        |
 
 
 ### **Bookings**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Hold the list of reservations for one user or one campsite | Reservation |
+| Hold the list of reservations for users and campsite owners | Reservation |
 | Split them into active, past and cancelled            | Campsite       |
 | Give the booked dates and free dates for a campsite   | User           |
-| Give the reservations shown in the Reservations tab   | Campsite Owner |
+|                                                       | Campsite Owner |
+|                                                       | App            |
 
 
 ### **App**
@@ -120,28 +123,40 @@
 |-------------------------------------------------------|----------------|
 | Find the user by device ID on launch                  | User           |
 | Show the right tabs for the role (user, owner, admin) | Campsite Owner |
-| Let an admin switch views                             | Admin          |
-| Show the policy and guidelines                        |                |
+| Let an admin act as a user and campsite owner         | Admin          |
+| Show the policy and guidelines                        | Campsite       |
+| Manage app flow (acts as a main class/function) + contains the implementation of all other classes + functionality | Lottery |
+|                                                       | Reservation    |
+|                                                       | Notification   |
+|                                                       | Bookings       |
+|                                                       | WaitingList    |
+|                                                       | Message        |
 
 
 ### **Notification**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Know who it is sent to                                | User           |
-| Carry the text: lottery win, lottery loss, or an owner update | Campsite Owner |
-| Go to a whole waiting list or to chosen users         | Lottery        |
-| Not be sent to a user who turned notifications off    | WaitingList    |
-| Show in the user's Notifications tab                  | Reservation    |
+| Know its sender, receiver, text and time (summarize message info) | User |
+| Convey its purpose: won, lost, confirmed, cancelled, owner announcement | Campsite Owner |
+| Skip users who opted out of notifications             | Lottery        |
+| Stay on record for the admin log                      | Reservation    |
+|                                                       | WaitingList    |
+|                                                       | Message        |
+|                                                       | App            |
 
 
 ### **Message**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Know its sender, recipient and time sent              | Campsite Owner |
-| Hold the message text                                 | User           |
-| Be kept in a log an admin can review                  | Admin          |
+| Know its sender (owner), receiver (user), reservation, text and time | User |
+| Stay on record for the admin log                      | Campsite Owner |
+| Prompt a notification if user opted in for notifications | Notification |
+|                                                       | Reservation    |
+|                                                       | Admin          |
+|                                                       | App            |
+
 
 
 
