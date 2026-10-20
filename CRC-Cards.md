@@ -78,6 +78,7 @@
 | Part of a user/campsite owner's profile               | Campsite       |
 |                                                       | Campsite Owner |
 |                                                       | User           |
+|                                                       | Admin           |
 
 
 
