@@ -60,7 +60,7 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Information to entrant                                   | App            |
-| Able to be booked by lottery-winning users            | Lottery        |
+| Able to be booked by lottery-winning entrants            | Lottery        |
 | Have waiting lists that can be joined/left by entrants and adjusted by campsite owners | Reservation   |                      
 |                                                       | WaitingList    |
 |                                                       | Lottery        |
@@ -121,7 +121,7 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Find the user by device ID on launch                  | Entrant          |
+| Identify user by device ID on launch                  | Entrant          |
 | Show the right tabs for the role (entrant, owner, admin) | Campsite Owner |
 | Let an admin access entrant and campsite owner functionality        | Admin          |
 | Show the policy and guidelines                        | Campsite       |
