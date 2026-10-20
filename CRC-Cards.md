@@ -14,7 +14,7 @@
 |                                                       | Photo          |
 
 
-**Campsite Owner**
+### **Campsite Owner**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -30,7 +30,7 @@
 |                                                       | Photo          |
 
 
-**Admin**
+### **Admin**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -42,7 +42,7 @@
 |                                                       | Message        |
 
 
-**Reservation**
+### **Reservation**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -55,7 +55,7 @@
 |                                                       | Bookings       |
 
 
-**Campsite**
+### **Campsite**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -70,7 +70,7 @@
 | | Photo|
 
 
-**Photo**
+### **Photo**
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -78,7 +78,7 @@
 | Part of a user/campsite owner's profile               | Campsite       |
 |                                                       | Campsite Owner |
 |                                                       | User           |
-|                                                       | Admin           |
+|                                                       | Admin          |
 
 
 
