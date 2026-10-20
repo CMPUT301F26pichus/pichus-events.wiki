@@ -1,7 +1,7 @@
 **User**
 
 | Responsibilities                                      | Collaborators  |
-|------------------------------------------------------------------------|
+|-------------------------------------------------------|----------------|
 | Browse campsites                                      | App            |
 | Enter/leave waiting lists                             | Campsite       |
 | Accept/reject a campsite if they’ve won a lottery     | WaitingList    |
