@@ -84,7 +84,7 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Know its applicable campsite or campsites             | WaitingList    |
+| Know its applicable campsite                          | WaitingList    |
 | Know the registration and booking periods             | Campsite       |
 | Know how many winners to pick                         | Campsite Owner |
 | Draw winners when registration closes                 | Entrant        |
@@ -138,7 +138,7 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Know its sender, receiver, text and time (summarize message info) | Entrant |
-| Convey its purpose: won, lost, confirmed, cancelled, owner announcement | Campsite Owner |
+| Convey its purpose: won, lost, confirmed, cancelled, owner announcement, etc | Campsite Owner |
 | Skip entrants who opted out of notifications             | Lottery        |
 | Stay on record for the admin log                      | Reservation    |
 |                                                       | WaitingList    |
