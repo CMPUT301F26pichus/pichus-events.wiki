@@ -82,6 +82,70 @@
 
 
 
+### **Lottery**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Know its campsite or campsites                        | WaitingList    |
+| Know the registration and booking periods             | Campsite       |
+| Know how many winners to pick                         | Campsite Owner |
+| Draw winners when registration closes                 | User           |
+| Tell winners and losers                               | Reservation    |
+| Create a reservation for each winner who accepts      | Notification   |
+
+
+### **WaitingList**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Know which users joined for a campsite                | User           |
+| Add and remove users                                  | Campsite       |
+| Enforce an optional capacity limit                    | Campsite Owner |
+| Hand its users to the lottery for the draw            | Lottery        |
+
+
+### **Bookings**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Hold the list of reservations for one user or one campsite | Reservation |
+| Split them into active, past and cancelled            | Campsite       |
+| Give the booked dates and free dates for a campsite   | User           |
+| Give the reservations shown in the Reservations tab   | Campsite Owner |
+
+
+### **App**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Find the user by device ID on launch                  | User           |
+| Show the right tabs for the role (user, owner, admin) | Campsite Owner |
+| Let an admin switch views                             | Admin          |
+| Show the policy and guidelines                        |                |
+
+
+### **Notification**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Know who it is sent to                                | User           |
+| Carry the text: lottery win, lottery loss, or an owner update | Campsite Owner |
+| Go to a whole waiting list or to chosen users         | Lottery        |
+| Not be sent to a user who turned notifications off    | WaitingList    |
+| Show in the user's Notifications tab                  | Reservation    |
+
+
+### **Message**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Know its sender, recipient and time sent              | Campsite Owner |
+| Hold the message text                                 | User           |
+| Be kept in a log an admin can review                  | Admin          |
+
+
+
+
 
 
 
