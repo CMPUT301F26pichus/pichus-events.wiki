@@ -10,8 +10,8 @@
 | Update name, email, phone number, opt-in for notifications | Reservation    |
 | Delete profile                                        | Bookings       |
 | View app policy & guidelines                          | Message        |
-| Rate campsites                                        | Notification   |
-|                                                       | Photo          |
+| Message campsite owners                               | Notification   |
+| Rate campsites                                       | Photo          |
 
 
 ### **Campsite Owner**
