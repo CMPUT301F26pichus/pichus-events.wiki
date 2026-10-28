@@ -102,7 +102,7 @@
 | Add and remove entrants                                  | Campsite Owner |
 | Enforce an optional capacity limit                    | Lottery        |
 | Hand enrolled entrants to the lottery for the draw            | App            |
-|                                                       | Notification   |
+| Connected to FireBase for database functionality      | Notification   |
 |                                                       | Message        |
 
 
@@ -113,7 +113,7 @@
 | Hold the list of reservations for entrants and campsite owners | Reservation |
 | Split them into active, past and cancelled            | Campsite       |
 | Give the booked dates and free dates for a campsite   | Entrant        |
-| Connected to FireBase to act as a database            | Campsite Owner |
+| Connected to FireBase for database functionality      | Campsite Owner |
 |                                                       | App            |
 
 
@@ -163,7 +163,7 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all messages | Message |
-| | App |
+| Connected to FireBase | App |
 
 
 ### **UserDB**
@@ -171,8 +171,8 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all user (entrant, owner, admin) data | Entrant |
-| | Campsite Owner |
-| | Admin          |
+| Connected to FireBase | Campsite Owner |
+| | Admin |
 | | App |
 
 
@@ -181,5 +181,5 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all campsite data (the fields mentioned in the User CRC Card) | Campsite |
-| | App |
+| Connected to FireBase | App |
 
