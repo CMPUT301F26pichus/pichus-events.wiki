@@ -2,15 +2,15 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Browse campsites                                      | App            |
+| Browse campsites (scanning QR codes, direct searches or filtering) | App            |
 | Enter/leave waiting lists                             | Campsite       |
 | Accept/reject a campsite if they’ve won a lottery     | WaitingList    |
-| View notifications                                    | Campsite Owner |
-| View reservations                                     | Lottery        |
-| Manage profile                                        | Reservation    |
-|                                                       | Bookings       |
-|                                                       | Message        |
-|                                                       | Notification   |
+| View notifications regarding lottery win/lose status and messages from owners | Campsite Owner |
+| View reservations (past, active and upcoming)         | Lottery        |
+| Update name, email, phone number, opt-in for notifications | Reservation    |
+| Delete profile                                        | Bookings       |
+| View app policy & guidelines                          | Message        |
+| Rate campsites                                        | Notification   |
 |                                                       | Photo          |
 
 
@@ -18,14 +18,14 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Add/Delete/Update their campsites                     | App            |
-| Set lottery winner limits                             | Campsite       |
+| Add/Delete/Update/View their campsites (name, location, description, occupancy, location, images, tags)| App            |
+| Set lottery winner limits, lottery timelines, waiting list capacities | Campsite       |
 | Set booking/reservation timelines                     | WaitingList    |
 | Reject reservations                                   | Entrant        |
-| View reservations                                     | Lottery        |
-| Message entrants                                      | Reservation    |
-| View notifications                                    | Bookings       |
-| Manage profile                                        | Message        |
+| View reservations (past, active, upcoming, cancelled) | Lottery        |
+| Message entrants in their campsite waiting list / reserved campsite | Reservation    |
+| View notifications for all sent messages              | Bookings       |
+| Generate promotional QR codes                         | Message        |
 |                                                       | Notification   |
 |                                                       | Photo          |
 
@@ -34,10 +34,10 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| View message logs                                     | App            |
-| Browse + delete profiles                              | Entrant        |
+| View all message & notification logs                  | App            |
+| Browse & delete profiles (entrants and owners), images, campsites | Entrant        |
 | Act as a campsite owner and entrant                   | Campsite Owner |
-| Browse + remove campsites                             | Campsite       |
+|                                                       | Campsite       |
 |                                                       | Photo          |
 |                                                       | Message        |
 
@@ -47,9 +47,9 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Record entrant                                        | App            |
-| Record campsite + owner                               | Lottery        |
-| Record start + end dates                              | Notification   |
-| Viewed/managed by entrants + campsite owners          | Campsite       |
+| Record campsite & owner                               | Lottery        |
+| Record start & end dates                              | Notification   |
+| Viewed/managed by entrants & campsite owners          | Campsite       |
 | Prompt confirmation notifications                     | Campsite Owner |
 |                                                       | Entrant        |
 |                                                       | Bookings       |
@@ -59,7 +59,7 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Information to entrant                                   | App            |
+| Information to entrant (name, location, occupancy, price, rating, promotional images, rules, availability, owner) | App            |
 | Able to be booked by lottery-winning entrants            | Lottery        |
 | Have waiting lists that can be joined/left by entrants and adjusted by campsite owners | Reservation   |                      
 |                                                       | WaitingList    |
