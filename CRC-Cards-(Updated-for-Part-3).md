@@ -180,6 +180,6 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Store all campsite data (the fields mentioned in the User CRC Card | Campsite |
+| Store all campsite data (the fields mentioned in the User CRC Card) | Campsite |
 | | App |
 
