@@ -113,7 +113,7 @@
 | Hold the list of reservations for entrants and campsite owners | Reservation |
 | Split them into active, past and cancelled            | Campsite       |
 | Give the booked dates and free dates for a campsite   | Entrant        |
-|                                                       | Campsite Owner |
+| Connected to FireBase to act as a database            | Campsite Owner |
 |                                                       | App            |
 
 
@@ -156,3 +156,30 @@
 |                                                       | Reservation    |
 |                                                       | Admin          |
 |                                                       | App            |
+
+
+### **MessageDB**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Store all messages | Message |
+| App |
+
+
+### **UserDB**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Store all user (entrant, owner, admin) data | Entrant |
+| Campsite Owner |
+| Admin          |
+| App |
+
+
+### **CampsiteDB**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Store all campsite data (the fields mentioned in the User CRC Card | Campsite |
+| App |
+
