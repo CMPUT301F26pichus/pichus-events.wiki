@@ -163,7 +163,7 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all messages | Message |
-| App |
+| | App |
 
 
 ### **UserDB**
@@ -171,9 +171,9 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all user (entrant, owner, admin) data | Entrant |
-| Campsite Owner |
-| Admin          |
-| App |
+| | Campsite Owner |
+| | Admin          |
+| | App |
 
 
 ### **CampsiteDB**
@@ -181,5 +181,5 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Store all campsite data (the fields mentioned in the User CRC Card | Campsite |
-| App |
+| | App |
 
