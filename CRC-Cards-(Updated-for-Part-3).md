@@ -24,7 +24,7 @@
 | Reject reservations                                   | Entrant        |
 | View reservations (past, active, upcoming, cancelled) | Lottery        |
 | Message entrants in their campsite waiting list / reserved campsite | Reservation    |
-| View notifications for all sent messages              | Bookings       |
+| View all notifications sent                           | Bookings       |
 | Generate promotional QR codes                         | Message        |
 |                                                       | Notification   |
 |                                                       | Photo          |
