@@ -1,0 +1,2 @@
+Done: the CRC fixes (LotteryService, NotificationService, the DB cards, specific responsibilities) and the project board (made by a teammate).
+Planned: the UI fixes (Figma team) and the WOW factor (to confirm with the team).
