@@ -117,17 +117,6 @@
 |                                                                     | App            |
 
 
-### **Bookings**
-
-| Responsibilities                                               | Collaborators  |
-|----------------------------------------------------------------|----------------|
-| Hold the list of reservations for entrants and campsite owners | Reservation    |
-| Split them into active, past and cancelled                     | Campsite       |
-| Give the booked dates and free dates for a campsite            | Entrant        |
-|                                                                | ReservationDB  |
-|                                                                | App            |
-
-
 ### **App**
 
 | Responsibilities                                                                                                   | Collaborators  |
