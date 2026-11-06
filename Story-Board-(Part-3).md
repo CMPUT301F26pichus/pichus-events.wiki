@@ -17,7 +17,7 @@ Flows ordered from top to bottom: New user → Entrant → Admin → Owner.
 
 ![image](https://github.com/user-attachments/assets/e0fa8e80-71fc-4789-b9a3-512b2bc59ba0)
 
-![image](https://github.com/user-attachments/assets/5dace8ec-9601-4127-80e0-bb4a674a4795)
+![image](https://github.com/user-attachments/assets/6410cab1-bad1-440d-bb36-b5e78f72d239)
 
 ![image](https://github.com/user-attachments/assets/bfd681b6-b824-4555-b3d8-d32f36925142)
 
