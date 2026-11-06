@@ -16,6 +16,8 @@
 
 
 ### November 4th, 2026
-<img width="838" height="1120" alt="568373DF-302D-4674-BE44-8FB363C536BC" src="https://github.com/user-attachments/assets/51345874-dfdc-4860-972c-4d7e19e22a35" />
-<img width="840" height="978" alt="3D029422-834C-4ABF-BC85-072EFC952C6E" src="https://github.com/user-attachments/assets/62349fdf-1899-4714-a341-2e4496da985c" />
+![image](https://github.com/user-attachments/assets/18c03f9d-6a01-477f-9d7b-803610008d17)
+![image](https://github.com/user-attachments/assets/8259d69f-9734-4781-b607-49446366f161)
+
+
 
