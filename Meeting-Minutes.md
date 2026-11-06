@@ -1,6 +1,6 @@
 ### October 7th, 2026
 
-<img width="1134" height="956" alt="B6E917CA-7C6B-4A53-B0A1-2093CA323305" src="https://github.com/user-attachments/assets/da154a5c-9b34-480f-8bcf-f45d48aab84b" />
+<img width="988" height="834" alt="8F6C29B2-F6DD-4FF5-8FDF-52AD54E6F87B" src="https://github.com/user-attachments/assets/b2080412-89cd-460f-8e55-910c73e7228b" />
 
 
 ### October 14th, 2026
