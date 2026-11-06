@@ -1,14 +1,16 @@
+> **Note:** Entrant, Campsite Owner and Admin are roles of one `User` class (`role` field), matching the UML and code. Their cards list what each role can do.
+
 ### **Entrant**
 
 | Responsibilities                                                                                      | Collaborators  |
 |-------------------------------------------------------------------------------------------------------|----------------|
-| Browse campsites (scanning QR codes, direct searches or filtering)                                    | App            |
+| Browse campsites (scanning QR codes, direct searches or filtering)                                    | MainActivity   |
 | Join or leave a campsite's waiting list from Campsite Info                                            | Campsite       |
 | If won: pick dates in the booking period, confirm or decline. If won several, pick one campsite first | WaitingList    |
 | View notifications regarding lottery win/lose status and messages from owners                         | Campsite Owner |
 | View active, past and cancelled reservations, cancel an active one, download one as CSV               | Lottery        |
 | Update name, email, phone number, opt-in for notifications                                            | Reservation    |
-| Delete profile                                                                                        | Bookings       |
+| Delete profile                                                                                        | ReservationDB  |
 | View app policy & guidelines                                                                          | Message        |
 | Message campsite owners                                                                               | Notification   |
 | Rate campsites 1 to 5 stars from a past reservation                                                   | Photo          |
@@ -18,13 +20,13 @@
 
 | Responsibilities                                                                                                      | Collaborators  |
 |-----------------------------------------------------------------------------------------------------------------------|----------------|
-| Add/Delete/Update/View their campsites (name, description, location on a map, max occupancy, amenities, tags, images) | App            |
+| Add/Delete/Update/View their campsites (name, description, location on a map, max occupancy, amenities, tags, images) | MainActivity   |
 | Create or edit a lottery for one or many campsites: registration period, booking period, number of winners, optional waitlist capacity                                       | WaitingList |
 | View a lottery's waiting list, and its winners once complete                                                          | Campsite       |
 | Reject a reservation, see whether the camper accepted the rules and policies                                          | Entrant        |
 | View reservations (past, active, upcoming, cancelled)                                                                 | Lottery        |
 | Message entrants in their campsite waiting list / reserved campsite                                                   | Reservation    |
-| View notifications they sent to entrants (sent tab)                                                                   | Bookings       |
+| View notifications they sent to entrants (sent tab)                                                                   | ReservationDB  |
 | Generate promotional QR codes                                                                                         | Message        |
 |                                                                                                                       | Notification   |
 |                                                                                                                       | Photo          |
@@ -34,7 +36,7 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| View all message & notification logs                  | App            |
+| View all message & notification logs                  | MainActivity   |
 | Browse profiles by username and images by photo ID, remove either. Remove a campsite from its info page | Entrant |
 | Act as a campsite owner and entrant                   | Campsite Owner |
 |                                                       | Campsite       |
@@ -53,7 +55,6 @@
 | Be cancelled by the entrant or rejected by the owner                     | Lottery             |
 | Export its details as a CSV                                              | LotteryService      |
 | Hold the entrant's star rating after the stay                            | NotificationService |
-|                                                                          | Bookings            |
 |                                                                          | ReservationDB       |
 
 
@@ -63,7 +64,7 @@
 |----------------------------------------------------------------------------------------------------------------------------|----------------|
 | Know its name, description, location (map pin), max occupancy, price per night, amenities, tags, rules and policies, owner | Campsite Owner |
 | Know its photos and its average star rating                                                                                | Photo          |
-| Know its booked dates                                                                                                      | Bookings       |
+| Know its booked dates                                                                                                      | ReservationDB  |
 | Have a QR code that opens its listing                                                                                      | Entrant        |
 | Be listed in a lottery by its owner                                                                                        | Lottery        |
 | Be removed by its owner or an admin                                                                                        | Admin          |
@@ -72,9 +73,11 @@
 
 ### **Photo**
 
+> Planned for the image stories (Part 4). In Part 3, a campsite's image is the `image` field on `Campsite`.
+
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Know its photo ID, image file and uploader            | App            |
+| Know its photo ID, image file and uploader            | MainActivity   |
 | Belong to a campsite listing or a user profile        | Campsite       |
 | Be found by photo ID and removed by an admin          | Campsite Owner |
 |                                                       | Entrant        |
@@ -91,7 +94,7 @@
 | Know its status: open or complete, and its winners once drawn | Entrant        |
 |                                                              | LotteryService |
 |                                                              | LotteryDB      |
-|                                                              | App            |
+|                                                              | MainActivity   |
 
 
 ### **LotteryService**
@@ -108,16 +111,16 @@
 
 | Responsibilities                                                    | Collaborators  |
 |---------------------------------------------------------------------|----------------|
-| Know which entrants joined for a campsite lottery                   | Entrant        |
+| Know which entrants joined, for one campsite                       | Entrant        |
 | Let the owner see who joined                                        | Campsite       |
 | Add and remove entrants                                             | Campsite Owner |
 | Enforce an optional capacity limit                                  | Lottery        |
 | Hand enrolled entrants to the lottery for the draw                  | LotteryService |
-|                                                                     | LotteryDB      |
-|                                                                     | App            |
+|                                                                     | WaitingListDB  |
+|                                                                     | MainActivity   |
 
 
-### **App**
+### **MainActivity**
 
 | Responsibilities                                                                                                   | Collaborators  |
 |--------------------------------------------------------------------------------------------------------------------|----------------|
@@ -158,7 +161,7 @@
 | Hand new messages to NotificationService              | NotificationService |
 |                                                       | Reservation         |
 |                                                       | Admin               |
-|                                                       | App                 |
+|                                                       | MainActivity        |
 
 
 ### **MessageDB**
@@ -166,7 +169,7 @@
 | Responsibilities       | Collaborators  |
 |------------------------|----------------|
 | Store all messages     | Message        |
-| Connected to FireBase  | App            |
+| Connected to FireBase  | MainActivity   |
  
 
 ### **UserDB**
@@ -176,7 +179,7 @@
 | Store all user (entrant, owner, admin) data | Entrant        |
 | Connected to FireBase                       | Campsite Owner |
 |                                             | Admin          |
-|                                             | App            |
+|                                             | MainActivity   |
 
 
 ### **CampsiteDB**
@@ -184,25 +187,37 @@
 | Responsibilities                                                        | Collaborators |
 |-------------------------------------------------------------------------|---------------|
 | Store all campsite data (the fields mentioned in the Campsite CRC Card) | Campsite      |
-| Connected to FireBase                                                   | App           |
+| Connected to FireBase                                                   | MainActivity  |
 
 
 ### **ReservationDB**
 
-| Responsibilities       | Collaborators |
-|------------------------|---------------|
-| Store all reservations | Reservation   |
-| Connected to FireBase  | Bookings      |
-|                        | App           |  
+| Responsibilities                                                         | Collaborators |
+|--------------------------------------------------------------------------|---------------|
+| Store all reservations                                                   | Reservation   |
+| Find an entrant's or owner's upcoming, past and cancelled reservations    | Entrant       |
+| Give a campsite's booked dates                                           | Campsite Owner |
+| Connected to FireBase                                                    | Campsite      |
+|                                                                          | MainActivity  |
+
+
+### **WaitingListDB**
+
+| Responsibilities                                          | Collaborators  |
+|-----------------------------------------------------------|----------------|
+| Store one waiting list per campsite                       | WaitingList    |
+| Add and remove entrants without going over capacity       | Entrant        |
+| Find the waiting lists an entrant has joined              | Campsite       |
+| Connected to FireBase                                     | MainActivity   |
 
 
 ### **LotteryDB**
 
 | Responsibilities                            | Collaborators |
 |---------------------------------------------|---------------|
-| Store all lotteries and their waiting lists | Lottery       |
+| Store all lotteries                         | Lottery       |
 | Connected to FireBase                       | WaitingList   |
-|                                             | App           |
+|                                             | MainActivity  |
 
 
 ### **NotificationDB**
@@ -211,4 +226,4 @@
 |-------------------------------------------|---------------------|
 | Store every sent notification (admin log) | Notification        |
 | Connected to FireBase                     | NotificationService |
-|                                           | App                 |
+|                                           | MainActivity        |
