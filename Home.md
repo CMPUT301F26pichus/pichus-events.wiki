@@ -1,1 +1,3 @@
-Welcome to the pichus-events wiki!
+## Additional Libraries Used:
+   - Zxing Android Embedded Library (https://github.com/journeyapps/zxing-android-embedded)
+ 
