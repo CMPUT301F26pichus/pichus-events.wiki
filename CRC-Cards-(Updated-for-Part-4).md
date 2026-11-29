@@ -174,6 +174,13 @@
 |                                                                     | MainActivity   |
 
 
+### **AvailabilityDB**
+
+| Responsibilities                          | Collaborators       |
+|-------------------------------------------|---------------------|
+| Store every campsite's availabilities     | Availability        |
+| Connected to FireBase                     | MainActivity        | 
+
 ### **CampsiteDB**
 
 | Responsibilities                                                        | Collaborators |
@@ -249,21 +256,3 @@
 | Add and remove entrants without going over capacity       | Entrant        |
 | Find the waiting lists an entrant has joined              | Campsite       |
 | Connected to FireBase                                     | MainActivity   |
-
-
-
-
-
-
-
-
-
-
-
-
-### **AvailabilityDB**
-
-| Responsibilities                          | Collaborators       |
-|-------------------------------------------|---------------------|
-| Store every campsite's availabilities     | Availability        |
-| Connected to FireBase                     | MainActivity        | 
