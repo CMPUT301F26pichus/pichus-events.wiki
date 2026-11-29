@@ -71,8 +71,6 @@
 
 ### **Image**
 
-> Planned for the image stories (Part 4). In Part 4, images are now a separate class.
-
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Know its image ID, image file and uploader            | MainActivity   |
