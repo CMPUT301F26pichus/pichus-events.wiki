@@ -71,9 +71,9 @@
 |                                                                                                                            | CampsiteDB     |
 
 
-### **Photo**
+### **Image**
 
-> Planned for the image stories (Part 4). In Part 3, a campsite's image is the `image` field on `Campsite`.
+> Planned for the image stories (Part 4). In Part 4, images are now a separate class.
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
@@ -227,3 +227,15 @@
 | Store every sent notification (admin log) | Notification        |
 | Connected to FireBase                     | NotificationService |
 |                                           | MainActivity        |
+
+
+### **ImageDB**
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Store all images used in the app (promotional images, profile pictures | MainActivity   |
+| Connected to FireBase                                 | Image          |
+|                                                       | Campsite
+|                                                       | Campsite Owner |
+|                                                       | Entrant        |
+|                                                       | Admin          |
