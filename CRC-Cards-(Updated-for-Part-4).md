@@ -193,7 +193,7 @@
 
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
-| Store all images used in the app (promotional images, profile pictures | MainActivity   |
+| Store all images used in the app (promotional images, profile pictures) | MainActivity   |
 | Connected to FireBase                                 | Image          |
 |                                                       | Campsite
 |                                                       | Campsite Owner |
