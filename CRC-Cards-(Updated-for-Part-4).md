@@ -37,7 +37,7 @@
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | View all message & notification logs                  | MainActivity   |
-| Browse profiles by username and images by photo ID, remove either. Remove a campsite from its info page | Entrant |
+| Browse profiles by username and images by image ID, remove either. Remove a campsite from its info page | Entrant |
 | Act as a campsite owner and entrant                   | Campsite Owner |
 |                                                       | Campsite       |
 |                                                       | Image          |
