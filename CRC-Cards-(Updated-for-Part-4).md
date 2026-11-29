@@ -70,6 +70,18 @@
 | Be removed by its owner or an admin                                                                                        | Admin          |
 |                                                                                                                            | CampsiteDB     |
 
+### **Availability**
+
+
+| Responsibilities                                      | Collaborators  |
+|-------------------------------------------------------|----------------|
+| Know its associated campsite (via campsite id)        | MainActivity   |
+| Store a list of dates                                 | Campsite       |
+| Set by campsite owner                                 | Campsite Owner |
+| Used as a search filter when browsing campsites       | Entrant        |
+| Available dates are chosen by entrants for reservations   | Reservation    |
+|                                                       | AvailabilityDB |       
+
 
 ### **Image**
 
@@ -82,6 +94,7 @@
 | Be found by image ID and removed by an admin          | Campsite Owner |
 |                                                       | Entrant        |
 |                                                       | Admin          |
+|                                                       | ImageDB        |
 
 
 ### **Lottery**
@@ -239,3 +252,19 @@
 |                                                       | Campsite Owner |
 |                                                       | Entrant        |
 |                                                       | Admin          |
+
+### **LotteryDB**
+
+| Responsibilities                            | Collaborators |
+|---------------------------------------------|---------------|
+| Store all lotteries                         | Lottery       |
+| Connected to FireBase                       | WaitingList   |
+|                                             | MainActivity  |
+
+
+### **AvailabilityDB**
+
+| Responsibilities                          | Collaborators       |
+|-------------------------------------------|---------------------|
+| Store every campsite's availabilities     | Availability        |
+| Connected to FireBase                     | MainActivity        | 
