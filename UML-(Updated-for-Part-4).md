@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/013cfec9-38ec-4d1c-8dd2-c7bbe757dd7e)
 
-### Notes 
+### General Notes 
    - AdminPage, AdminToolCard, BackButton, BottomNavigationBar, CampsiteCard, CampsiteImage, CampsiteImageCard, CampsiteImageCarousel, CampsiteMapView, ImageUtils, ProfilePicture, and UserProfileCard are additional composable functions used in the screens
 
    - UserDB: update functions include: 
@@ -18,4 +18,7 @@
     - updateDescription(newDescription: String, campsite: Campsite)
     - updateTags(newTags: String, campsite: Campsite)
     - updateRating(campsiteId: String, newRating: Double, onSuccess: function, onFailure: function) 
+
+### Design Patterns
+    - DB classes follow the Singleton pattern 
 
