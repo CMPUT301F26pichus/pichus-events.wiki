@@ -19,5 +19,9 @@
 ![image](https://github.com/user-attachments/assets/cb527ce3-12c5-49f5-be56-0f72c5fb9b96)
 ![image](https://github.com/user-attachments/assets/8259d69f-9734-4781-b607-49446366f161)
 
+### November 18th, 2026
+![image](https://github.com/user-attachments/assets/395a1b84-ceae-41c4-8eaf-db9d5a456574)
+![image](https://github.com/user-attachments/assets/5de4ac3e-5d3a-43c8-9cda-5b0b14ce9cb1)
+
 
 
