@@ -20,5 +20,5 @@
     - updateRating(campsiteId: String, newRating: Double, onSuccess: function, onFailure: function) 
 
 ### Design Patterns
-    - DB classes follow the Singleton pattern 
+  - DB classes follow the Singleton pattern 
 
